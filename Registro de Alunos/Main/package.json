@@ -1,0 +1,12 @@
+{
+  "name": "registro-alunos",
+  "version": "1.0.0",
+  "description": "Sistema de Registro de Alunos",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y browser-sync start --server --files \"*.html, *.css, *.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

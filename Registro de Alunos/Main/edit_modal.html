@@ -1,0 +1,48 @@
+<div class="modal fade text-dark" id="modalEditar" tabindex="-1" aria-labelledby="modalEditarLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalEditarLabel">Editar Aluno</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <form id="form-editar">
+                    <input type="hidden" id="edit-id">
+                    
+                    <div class="mb-3">
+                        <label for="edit-nome" class="form-label">Nome</label>
+                        <input type="text" class="form-control" id="edit-nome" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="edit-email" class="form-label">Email</label>
+                        <input type="email" class="form-control" id="edit-email" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="edit-ra" class="form-label">R.A</label>
+                        <input type="text" class="form-control" id="edit-ra" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="edit-curso" class="form-label">Curso</label>
+                        <input type="text" class="form-control" id="edit-curso" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <span class="d-block form-label mb-2">Status</span>
+                        <label class="switch">
+                            <input type="checkbox" id="edit-status">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    
+                    <div class="modal-footer px-0 pb-0 pt-3">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                        <button type="submit" class="btn btn-primary">Salvar Alterações</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
